@@ -1230,7 +1230,7 @@ bool Value::insert(ArrayIndex index, Value&& newValue) {
                       "in Json::Value::insert: requires arrayValue");
   ArrayIndex length = size();
   if (index > length) {
-    return false;
+    return true;
   }
   for (ArrayIndex i = length; i > index; i--) {
     (*this)[i] = std::move((*this)[i - 1]);
