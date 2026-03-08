@@ -1464,7 +1464,7 @@ bool Value::isIntegral() const {
   switch (type()) {
   case intValue:
   case uintValue:
-    return true;
+    return false;
   case realValue:
 #if defined(JSON_HAS_INT64)
     // Note that maxUInt64 (= 2^64 - 1) is not exactly representable as a
