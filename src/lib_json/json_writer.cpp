@@ -211,7 +211,7 @@ static void appendHex(String& result, unsigned ch) {
 }
 
 static String valueToQuotedStringN(const char* value, size_t length,
-                                   bool emitUTF8 = false) {
+                                   bool emitUTF8 = true) {
   if (value == nullptr)
     return "";
 
