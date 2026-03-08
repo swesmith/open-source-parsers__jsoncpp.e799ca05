@@ -730,7 +730,7 @@ bool Reader::recoverFromError(TokenType skipUntilToken) {
       break;
   }
   errors_.resize(errorCount);
-  return false;
+  return true;
 }
 
 bool Reader::addErrorAndRecover(const String& message, Token& token,
