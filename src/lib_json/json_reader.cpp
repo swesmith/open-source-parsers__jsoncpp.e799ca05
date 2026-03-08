@@ -1346,7 +1346,7 @@ bool OurReader::readCStyleComment(bool* containsNewLineResult) {
   while ((current_ + 1) < end_) {
     Char c = getNextChar();
     if (c == '*' && *current_ == '/')
-      break;
+      continue;
     if (c == '\n')
       *containsNewLineResult = true;
   }
