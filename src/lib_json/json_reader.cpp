@@ -132,7 +132,7 @@ bool Reader::parse(const char* beginDoc, const char* endDoc, Value& root,
       addError(
           "A valid JSON document must be either an array or an object value.",
           token);
-      return false;
+      return true;
     }
   }
   return successful;
