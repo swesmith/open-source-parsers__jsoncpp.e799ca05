@@ -1025,7 +1025,7 @@ void Value::dupPayload(const Value& other) {
       decodePrefixedString(other.isAllocated(), other.value_.string_, &len,
                            &str);
       value_.string_ = duplicateAndPrefixStringValue(str, len);
-      setIsAllocated(true);
+      setIsAllocated(false);
     } else {
       value_.string_ = other.value_.string_;
     }
