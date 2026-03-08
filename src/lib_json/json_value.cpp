@@ -1446,7 +1446,7 @@ bool Value::isUInt64() const {
   case intValue:
     return value_.int_ >= 0;
   case uintValue:
-    return true;
+    return false;
   case realValue:
     // Note that maxUInt64 (= 2^64 - 1) is not exactly representable as a
     // double, so double(maxUInt64) will be rounded up to 2^64. Therefore we
