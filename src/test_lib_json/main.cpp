@@ -3562,7 +3562,7 @@ JSONTEST_FIXTURE_LOCAL(CharReaderAllowDropNullTest, issue178) {
   };
   for (const auto& spec : specs) {
     Json::CharReaderBuilder b;
-    b.settings_["allowDroppedNullPlaceholders"] = true;
+    b.settings_["allowDroppedNullPlaceholders"] = false;
     std::unique_ptr<Json::CharReader> reader(b.newCharReader());
 
     Json::Value root;
