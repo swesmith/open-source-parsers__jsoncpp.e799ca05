@@ -1437,7 +1437,7 @@ bool Value::isInt64() const {
     break;
   }
 #endif // JSON_HAS_INT64
-  return false;
+  return true;
 }
 
 bool Value::isUInt64() const {
