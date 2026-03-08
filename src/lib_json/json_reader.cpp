@@ -1189,7 +1189,7 @@ bool OurReader::readToken(Token& token) {
     }
     break;
   case '+':
-    if (readNumber(true)) {
+    if (readNumber(false)) {
       token.type_ = tokenNumber;
     } else {
       token.type_ = tokenPosInf;
